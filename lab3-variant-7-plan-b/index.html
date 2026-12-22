@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор · Лабораторна робота №3</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <a href="../">← Лабораторна робота №3</a>
+  <h1>Калькулятор</h1>
+  <div class="display">
+    <label>Вираз
+      <input id="expression" readonly placeholder="0">
+    </label>
+    <label>Результат
+      <input id="result" readonly value="0">
+    </label>
+    <span role="status"></span>
+  </div>
+  <div id="keys">
+    <button class="wide">C</button>
+    <button aria-label="Стерти символ">⌫</button>
+    <button class="op">÷</button>
+    <button>7</button><button>8</button><button>9</button>
+    <button class="op">×</button>
+    <button>4</button><button>5</button><button>6</button>
+    <button class="op">−</button>
+    <button>1</button><button>2</button><button>3</button>
+    <button class="op">+</button>
+    <button class="wide">0</button>
+    <button>,</button>
+    <button class="equal">=</button>
+  </div>
+</main>
+</body>
+</html>
