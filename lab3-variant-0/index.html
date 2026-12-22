@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Галерея · Лабораторна робота №3</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <a href="../">← Лабораторна робота №3</a>
+  <h1>Галерея</h1>
+  <div class="layout">
+    <figure>
+      <div class="preview">
+        <img id="photo" src="images/1.jpg" width="600" height="400"
+          alt="Дерев’яний будинок на березі гірського озера">
+      </div>
+      <figcaption aria-live="polite"></figcaption>
+    </figure>
+    <form>
+      <label>Фотографія
+        <select id="choice">
+          <option value="1">01 · Будинок біля озера</option>
+          <option value="2">02 · Гори</option>
+          <option value="3">03 · Дорога в тумані</option>
+          <option value="4">04 · Човни</option>
+          <option value="5">05 · Світанок</option>
+          <option value="6">06 · Хвиля</option>
+          <option value="7">07 · Студія</option>
+          <option value="8">08 · Піаніно</option>
+          <option value="9">09 · Гітара</option>
+        </select>
+      </label>
+      <div class="pair">
+        <label>Ширина, px
+          <input id="w" type="number" min="1" max="2000" value="600" required>
+        </label>
+        <label>Висота, px
+          <input id="h" type="number" min="1" max="2000" value="400" required>
+        </label>
+      </div>
+      <label>Товщина рамки, px
+        <input id="border" type="number" min="0" max="40" value="0" required>
+      </label>
+      <label>Альтернативний текст
+        <textarea id="alt" rows="2" maxlength="250"></textarea>
+      </label>
+      <div class="pair">
+        <button>Застосувати</button>
+        <button type="button" id="reset">Скинути</button>
+      </div>
+    </form>
+  </div>
+</main>
+</body>
+</html>
